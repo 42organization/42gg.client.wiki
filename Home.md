@@ -1,6 +1,6 @@
 🌈Welcome to the 42arcade.gg.client wiki!🌈
 
-# 😇 팀소개
+# 😊 팀소개
 
 <table>
   <tr>
@@ -28,5 +28,5 @@
 + 😲 오버커뮤니케이션 할 것!
 + [📌git](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
 
-# 설계
+# 📌 설계
 + [🌈Figma](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
