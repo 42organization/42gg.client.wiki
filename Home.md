@@ -1,0 +1,29 @@
+🌈Welcome to the 42arcade.gg.client wiki!🌈
+
+# 😇 팀소개
+
+<table>
+  <tr>
+    <td>🐰</td>
+    <td>🐻</td>
+    <td>🐶</td>
+    <td>🐨</td>
+  </tr>
+  <tr>
+    <td align=center><a href="https://github.com/pearpearB">@jabae</a></td>
+    <td align=center><a href="https://github.com/KimDae-hyun">@daekim</a></td>
+    <td align=center><a href="https://github.com/su1715">@sujpark</a></td>
+    <td align=center><a href="https://github.com/Arkingco">@kipark</a></td>
+  </tr>
+</table>
+
+# 🗣 회의록
+
++ [🧎‍♂️Week1: 자기소개 및 기획]()
++ [👨‍🦯Week2: 기획 및 화면 설계]()
++ 🏃‍♂️Week3
++ 👨‍🦼Week4
+
+# 🤝 Team Rule
++ 😲 오버커뮤니케이션 할 것!
++ [📌git]()
