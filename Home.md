@@ -26,4 +26,4 @@
 
 # 🤝 Team Rule
 + 😲 오버커뮤니케이션 할 것!
-+ [📌git]()
++ [📌git](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
