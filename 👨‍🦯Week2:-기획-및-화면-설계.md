@@ -62,7 +62,7 @@ Daekim, kipark 숙제 발표
 
 + kipark, daekim 과제
   + Async await 학습
-  + Axios + Next API 사용해서 적용하기 + 코드리뷰 할꺼임 만들어야함
+  + Axios + Next API 사용해서 적용하기 + 코드리뷰
   + useState useEffect 학습
   + + 시간 남으면 recoil :
 
