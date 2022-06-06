@@ -65,6 +65,11 @@ Daekim, kipark 숙제 발표
   + Axios + Next API 사용해서 적용하기 + 코드리뷰
   + useState useEffect 학습
   + + 시간 남으면 recoil :
-
++ sujpark
+  + next api 매치 페이지 연결 코드 작성 및 푸시
+  + issue 수정
+  + msw 모듈 삭제
+  + import 규칙 정하기
+  + 매치 페이지 이어서 제작
 + 다음 프론트 회의 : 6월 7일 회의
 + 특이사항 : 6월 7일 jabae님 불참
