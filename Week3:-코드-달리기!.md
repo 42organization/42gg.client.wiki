@@ -34,5 +34,8 @@ Daekim, kipark 숙제 발표
   + msw 모듈 삭제
   + import 규칙 정하기
   + 매치 페이지 이어서 제작
++ jabae
+  + 레이아웃 scss 적용
+  + 알림 next api 연결
 + 다음 프론트 회의 : 6월 7일 회의
 + 특이사항 : 6월 7일 jabae님 불참
