@@ -21,7 +21,7 @@
 
 + [🧎‍♂️Week1: 자기소개 및 기획 참여](https://github.com/42organization/42arcade.gg.client/wiki/🧎%E2%80%8D♂%EF%B8%8FWeek1:-자기소개-및-기획)
 + [👨‍🦯Week2: 기획 및 화면 설계](https://github.com/42organization/42arcade.gg.client/wiki/👨%E2%80%8D🦯Week2:-기획-및-화면-설계)
-+ [🏃‍♂️Week3: 코드 달리기!](https://github.com/42organization/42arcade.gg.client/wiki/Week3:-코드-달리기!)
++ [🏃‍♂️Week3: 코드 달리기!](https://github.com/42organization/42arcade.gg.client/wiki/🏃%E2%80%8D♂%EF%B8%8FWeek3:-코드-달리기!)
 + 👨‍🦼Week4
 
 # 🤝 Team Rule
