@@ -44,7 +44,7 @@
   <tr>
     <td align=center> 해결 </td>
     <td align=center>[Recoil] Duplicate atom key</td>
-    <td align=center> 원인 및 해결 </td>
+    <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Recoil-:-Duplicate-atom-key"> [원인 및 해결]</a></td>
   </tr>
 </table>
 
