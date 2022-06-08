@@ -34,3 +34,6 @@
 
 # 🧩 문제 해결
 + [문제 해결 리스트](https://github.com/42organization/42arcade.gg.client/wiki/%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+
+# 💪 공부 자료
++ [공부 자료](https://github.com/42organization/42arcade.gg.client/wiki/%EA%B3%B5%EB%B6%80-%EC%9E%90%EB%A3%8C)
