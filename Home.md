@@ -38,19 +38,33 @@
 <table>
   <tr>
     <th>해결 여부</th>
+    <th>작성자</th>
     <th>문제</th>
     <th>링크</th>
   </tr>
   <tr>
     <td align=center> 해결 </td>
+    <td align=center><a href="https://github.com/su1715">@sujpark</a></td>
     <td align=center>[Recoil] Duplicate atom key</td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Recoil-:-Duplicate-atom-key"> [원인 및 해결]</a></td>
   </tr>
   <tr>
     <td align=center> 해결 </td>
+    <td align=center><a href="https://github.com/su1715">@sujpark</a></td>
     <td align=center>[Chromium] possible side effect in debug evaluate</td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Chromium-:-possible-side-effect-in-debug-evaluate"> [원인 및 해결]</a></td>
   </tr>
+<!--
+  작성예시
+  복사 후 느낌표사이에 들어가야하는 것들을 커스텀해서 사용해주세요
+  <tr>
+    <td align=center> 해결 </td>
+    <td align=center> !!팀 소개에서 내 링크 가져오기!! </td>
+    <td align=center> !![플랫폼 or 콘텐츠 명] 에러 이름, 문제 상황!! </td>
+    <td align=center><a href="!!링크 넣어주세요!!"> [원인 및 해결]</a></td>
+  </tr>
+-->
+
 
 </table>
 
