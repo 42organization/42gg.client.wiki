@@ -33,4 +33,4 @@
 + ✨Figma 화면디자인(추후)
 
 # 🧩 문제 해결
-+ 추가예정
++ [문제 해결 리스트](https://github.com/42organization/42arcade.gg.client/wiki/%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8:문제 해결했다!)
