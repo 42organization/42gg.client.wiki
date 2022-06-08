@@ -32,5 +32,5 @@
 + [🌈Figma 화면설계](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
 + ✨Figma 화면디자인(추후)
 
-# 🌱 에러 위키
+# 🧩 문제 해결
 + 추가예정
