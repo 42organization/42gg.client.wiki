@@ -1,0 +1,58 @@
+🌈Welcome to the 42arcade.gg.client wiki!🌈
+
+# 😊 팀소개
+
+<table>
+  <tr>
+    <td>🐰</td>
+    <td>🐻</td>
+    <td>🦁</td>
+    <td>🐨</td>
+  </tr>
+  <tr>
+    <td align=center><a href="https://github.com/pearpearB">@jabae</a></td>
+    <td align=center><a href="https://github.com/KimDae-hyun">@daekim</a></td>
+    <td align=center><a href="https://github.com/su1715">@sujpark</a></td>
+    <td align=center><a href="https://github.com/Arkingco">@kipark</a></td>
+  </tr>
+</table>
+
+# 🗣 회의록
+
++ [🧎‍♂️Week1: 자기소개 및 기획 참여](https://github.com/42organization/42arcade.gg.client/wiki/🧎%E2%80%8D♂%EF%B8%8FWeek1:-자기소개-및-기획)
++ [👨‍🦯Week2: 기획 및 화면 설계](https://github.com/42organization/42arcade.gg.client/wiki/👨%E2%80%8D🦯Week2:-기획-및-화면-설계)
++ [🏃‍♂️Week3: 코드 달리기!](https://github.com/42organization/42arcade.gg.client/wiki/🏃%E2%80%8D♂%EF%B8%8FWeek3:-코드-달리기!)
++ 👨‍🦼Week4
+
+# 🤝 Team Rule
++ 😲 오버커뮤니케이션 할 것!
++ [📌git](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
+
+# 📌 설계
++ [🌈Figma 화면설계](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
++ ✨Figma 화면디자인(추후)
+
+# 🧩 문제 해결
++ [문제 해결 리스트](https://github.com/42organization/42arcade.gg.client/wiki/%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+
+<table>
+  <tr>
+    <th>해결 여부</th>
+    <th>문제</th>
+    <th>링크</th>
+  </tr>
+  <tr>
+    <td align=center> 해결 </td>
+    <td align=center>[Recoil] Duplicate atom key</td>
+    <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Recoil-:-Duplicate-atom-key"> [원인 및 해결]</a></td>
+  </tr>
+  <tr>
+    <td align=center> 해결 </td>
+    <td align=center>[Chromium] possible side effect in debug evaluate</td>
+    <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Chromium-:-possible-side-effect-in-debug-evaluate"> [원인 및 해결]</a></td>
+  </tr>
+
+</table>
+
+# 💪 공부 자료
++ [공부 자료](https://github.com/42organization/42arcade.gg.client/wiki/%EA%B3%B5%EB%B6%80-%EC%9E%90%EB%A3%8C)
