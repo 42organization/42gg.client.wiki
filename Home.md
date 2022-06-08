@@ -10,10 +10,10 @@
     <td>🐨</td>
   </tr>
   <tr>
-    <td align=center><a href="https://github.com/pearpearB">@jabae</a></td>
-    <td align=center><a href="https://github.com/KimDae-hyun">@daekim</a></td>
-    <td align=center><a href="https://github.com/su1715">@sujpark</a></td>
-    <td align=center><a href="https://github.com/Arkingco">@kipark</a></td>
+    <td align=center><a href="https://github.com/pearpearB">배재영 @jabae</a></td>
+    <td align=center><a href="https://github.com/KimDae-hyun">김대현 @daekim</a></td>
+    <td align=center><a href="https://github.com/su1715">박수정 @sujpark</a></td>
+    <td align=center><a href="https://github.com/Arkingco">박기선 @kipark</a></td>
   </tr>
 </table>
 
@@ -33,7 +33,6 @@
 + ✨Figma 화면디자인(추후)
 
 # 🧩 문제 해결
-+ [문제 해결 리스트](https://github.com/42organization/42arcade.gg.client/wiki/%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
 <table>
   <tr>
@@ -44,13 +43,13 @@
   </tr>
   <tr>
     <td align=center> 해결 </td>
-    <td align=center><a href="https://github.com/su1715">@sujpark</a></td>
+    <td align=center><a href="https://github.com/su1715">박수정 @sujpark</a></td>
     <td align=center>[Recoil] Duplicate atom key</td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Recoil-:-Duplicate-atom-key"> [원인 및 해결]</a></td>
   </tr>
   <tr>
     <td align=center> 해결 </td>
-    <td align=center><a href="https://github.com/su1715">@sujpark</a></td>
+    <td align=center><a href="https://github.com/su1715">박수정 @sujpark</a></td>
     <td align=center>[Chromium] possible side effect in debug evaluate</td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Chromium-:-possible-side-effect-in-debug-evaluate"> [원인 및 해결]</a></td>
   </tr>
