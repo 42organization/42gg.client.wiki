@@ -29,7 +29,7 @@
 + [📌git](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
 
 # 📌 설계
-+ [🌈Figma 화면설계](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
++ [🌈Figma 화면설계(6/2)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
 + ✨Figma 화면디자인(추후)
 
 # 🧩 문제 해결
