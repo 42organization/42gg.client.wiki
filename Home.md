@@ -55,6 +55,13 @@
     <td align=center>[Chromium] possible side effect in debug evaluate</td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Chromium-:-possible-side-effect-in-debug-evaluate"> [원인 및 해결]</a></td>
   </tr>
+<tr>
+    <td align=center> 미해결 </td>
+    <td align=center> <a href="https://github.com/su1715">박수정 @sujpark</a></td>
+    <td align=center> [Frontend] 에러 핸들링을 어떻게 할 것인가 </td>
+    <td align=center> 작성 중 </td>
+  </tr>
+
 <!--
   작성예시
   복사 후 느낌표사이에 들어가야하는 것들을 커스텀해서 사용해주세요
