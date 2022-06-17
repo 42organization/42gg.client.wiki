@@ -8,12 +8,14 @@
     <td>🐻</td>
     <td>🦁</td>
     <td>🐨</td>
+    <td>🐻‍❄️</td>
   </tr>
   <tr>
     <td align=center><a href="https://github.com/pearpearB">배재영 @jabae</a></td>
     <td align=center><a href="https://github.com/KimDae-hyun">김대현 @daekim</a></td>
     <td align=center><a href="https://github.com/su1715">박수정 @sujpark</a></td>
     <td align=center><a href="https://github.com/Arkingco">박기선 @kipark</a></td>
+    <td align=center><a href="https://github.com/tamagoyakii">김지현 @jihyukim</a></td>
   </tr>
 </table>
 
