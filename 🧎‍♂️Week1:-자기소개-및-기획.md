@@ -5,7 +5,7 @@
 + 전체 회의 참석
   + 시나리오 공유
 + 프론트 회의
-  + 리드 : jabae
+  + 프론트 팀 리드 : jabae
   + 언어(javascript typescript)
   + 상태관리 라이브러리(recoil redux)
   + 프레임워크 next.js
