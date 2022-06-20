@@ -33,9 +33,9 @@
 # 📌 설계
 + [🌈Figma 화면설계(6/2)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
 + ✨Figma 화면디자인(추후)
++ [🛣Figma 뷰 플로우차트(6/20)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1)
 
 # 🧩 문제 해결
-
 <table>
   <tr>
     <th>해결 여부</th>
