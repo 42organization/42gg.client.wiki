@@ -4,9 +4,9 @@
 
 <table>
   <tr>
-    <td>🐰</td>
+    <td>리드🐰</td>
     <td>🐻</td>
-    <td>🦁</td>
+    <td>PM 🦁</td>
     <td>🐨</td>
     <td>🐻‍❄️</td>
   </tr>
