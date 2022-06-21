@@ -33,7 +33,7 @@
 
 + [📌git](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
 
-# 📌 설계
+# 🖼 설계
 + [🌈Figma 화면설계(6/2)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
 + [🛣Figma 뷰 플로우차트(6/20)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1)
 + [✨Figma 화면디자인(6/21)](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1)
