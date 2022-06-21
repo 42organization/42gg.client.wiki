@@ -27,7 +27,9 @@
 + [👨‍🦼Week4: 코드 전력질주! 및 디자인](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%A6%BCWeek4-%EC%BD%94%EB%93%9C-%EC%A0%84%EB%A0%A5%EC%A7%88%EC%A3%BC!)
 
 # 🤝 Team Rule
-+ 😲 오버커뮤니케이션 할 것!
++ 오버커뮤니케이션을 통해 의견조율 및 상황 공유하기
++ 확실하지 않은 부분이 있다면 혼자 결정하지 말고 서로 공유하기!(문제상황, 이유분석)
++ 각자의 의견을 존중하며 배려하기(둥글게😊)
 + [📌git](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
 
 # 📌 설계
