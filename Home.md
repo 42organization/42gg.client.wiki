@@ -80,4 +80,13 @@
 </table>
 
 # 💪 공부 자료
-+ [공부 자료](https://github.com/42organization/42arcade.gg.client/wiki/%EA%B3%B5%EB%B6%80-%EC%9E%90%EB%A3%8C)
+- [개인 프로필 페이지 chart Library](https://react-chartjs-2.js.org/examples/line-chart)
+- [자배님의 css 정리](https://www.notion.so/SCSS-72a5896598b64beeadca8e953f7283a9)
+- [CSS 상대 단위 - em과 rem](https://www.daleseo.com/css-em-rem/)
+- [React API를 연동한 Paigination 구현 ](https://cotak.tistory.com/112)
+- [Next.js 100% 활용하기 (feat. getInitialProps, getStaticPath, getStaticProps, getServerSideProps, storybook)](https://velog.io/@devstone/Next.js-100-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-feat.-initialProps-webpack-storybook)
+- [이번에야말로 CSS Flex를 익혀보자](https://studiomeal.com/archives/197)
+- [타입스크립트 쓰는 이유 & 필수 문법 10분 정리](https://www.youtube.com/watch?v=xkpcNolC270)
+- [Github 공동작업을 위한 안전한 fork 사용법(1)](https://engineering-skcc.github.io/github%20pages/github-pages-fork-1/)
+- [Git 다루기 (Branch, Merge, Conflict, Fork, Pull request)](https://serzhul.io/git/git-%EB%8B%A4%EB%A3%A8%EA%B8%B0-(branch,-merge,-conflict,-fork,-pull-request)/)
+- [프로그레시브 웹 앱(PWA)이란 무엇이며, 왜 필요한가?](https://blog.wishket.com/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%A0%88%EC%8B%9C%EB%B8%8C-%EC%9B%B9-%EC%95%B1pwa%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B4%EB%A9%B0-%EC%99%9C-%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80)
