@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td>리드🐰</td>
+    <td>LEAD🐰</td>
     <td>🐻</td>
     <td>PM 🦁</td>
     <td>🐨</td>
