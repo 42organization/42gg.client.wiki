@@ -26,7 +26,7 @@
 + [🏃‍♂️Week3: 코드 달리기!](https://github.com/42organization/42arcade.gg.client/wiki/🏃%E2%80%8D♂%EF%B8%8FWeek3:-코드-달리기!)
 + [👨‍🦼Week4: 코드 전력질주! 및 디자인](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%A6%BCWeek4-%EC%BD%94%EB%93%9C-%EC%A0%84%EB%A0%A5%EC%A7%88%EC%A3%BC!)
 + [🎨Week5: 스타일링? 디자인? 난 둘 다 좋아](https://github.com/42organization/42arcade.gg.client/wiki/🎨Week5:-스타일링%3F-디자인%3F-난-둘-다-좋아)
-+ [🔌Week6: 스타일링 마무리 및 서버와 연결!](https://github.com/42organization/42arcade.gg.client/wiki/🔌Week6:-스타일링-마무리-및-서버와-연결!)
++ [🔌Week6: 서버와 연결! 및 테스트](https://github.com/42organization/42arcade.gg.client/wiki/🔌Week6:-스타일링-마무리-및-서버와-연결!)
 
 # 🤝 Team Rule
 + 오버커뮤니케이션을 통해 의견조율 및 상황 공유하기
