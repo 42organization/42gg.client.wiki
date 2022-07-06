@@ -40,6 +40,9 @@
 + [🛣Figma 뷰 플로우차트(6/20)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1) | <a href="https://github.com/Arkingco">박기선 @kipark</a> 
 + [✨Figma 화면디자인(6/21)](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1) | <a href="https://github.com/pearpearB">배재영 @jabae</a> & <a href="https://github.com/tamagoyakii">김지현 @jihyukim</a>
 
+# 📑 Docs
++ [📕 에러 정리](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%93%9D-%EB%8B%B4%EB%8B%B9-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%84-%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-%EC%A0%95%EB%A6%AC) | <a href="https://github.com/KimDae-hyun">김대현 @daekim</a>
+
 # 🧩 문제 해결
 <table>
   <tr>
