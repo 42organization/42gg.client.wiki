@@ -43,6 +43,7 @@
 # 📑 Docs
 + [📚 기능 구현 정리](https://seen-crime-5eb.notion.site/3bcb891ed1924b6dadfb32995a2105d5?v=ab46884c883a4eb0b5685de097c0a864) | <a href="https://github.com/KimDae-hyun">김대현 @daekim</a>
 + [📕 에러 정리](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%93%9D-%EB%8B%B4%EB%8B%B9-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%84-%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-%EC%A0%95%EB%A6%AC) | <a href="https://github.com/KimDae-hyun">김대현 @daekim</a>
++ [📸 [s3 + cloudFront + github action] 배포 자동화 메뉴얼 ](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%93%B8-%5Bs3---cloudFront---github-action%5D-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%EB%A9%94%EB%89%B4%EC%96%BC-%F0%9F%93%B8)
 
 # 🧩 문제 해결
 <table>
