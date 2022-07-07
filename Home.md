@@ -8,7 +8,7 @@
     <td>🐻</td>
     <td>PM 🦁</td>
     <td>🐨</td>
-    <td>🐻‍❄️</td>
+    <td>🐤</td>
   </tr>
   <tr>
     <td align=center><a href="https://github.com/pearpearB">배재영 @jabae</a></td>
