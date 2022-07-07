@@ -88,6 +88,7 @@
 # 💪 공부 자료
 - [개인 프로필 페이지 chart Library](https://react-chartjs-2.js.org/examples/line-chart)
 - [자배님의 scss 정리](https://www.notion.so/SCSS-72a5896598b64beeadca8e953f7283a9)
+- [자배님의 next/Image 정리](https://www.notion.so/NextJS-Image-9a392c7e14df4460bf1f5f37d05d35fa)
 - [CSS 상대 단위 - em과 rem](https://www.daleseo.com/css-em-rem/)
 - [React API를 연동한 Paigination 구현 ](https://cotak.tistory.com/112)
 - [Next.js 100% 활용하기 (feat. getInitialProps, getStaticPath, getStaticProps, getServerSideProps, storybook)](https://velog.io/@devstone/Next.js-100-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-feat.-initialProps-webpack-storybook)
