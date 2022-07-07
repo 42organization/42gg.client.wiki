@@ -1,3 +1,18 @@
+
+## 배포 방법
+- 배포 방법
+    - 배포 방법은 workflow파일의 트리거 부분을 먼저 확인한다.
+    - on:
+      push:
+        branches:
+          - deploy
+    - 트리거 방법에 맞춰서 깃 허브 이벤트를 주면 된다
+    - 지금과 같은 경우는 push branches : deploy 로 되어 있으니 deploy에 Push가 되면 자동으로 github Action 으로 들어가 workFlow가 작동된다.
+# 배포 확인
+- 배포 확인
+    - github Action 페이지로 가면 지금까지 해온 workFlow를 볼 수 있다.
+    - 또한 각 workFlow로 들어가면 프로세스로 배포가 되었는지를 확인할 수 있다
+    
 ## 배포 자동화  
 - 배포 자동화
     - 배포 자동화 할 레포지토리의 최상위 폴더에 .`github/workflows` 폴더를 만들기
@@ -126,22 +141,6 @@
     - run: aws cloudfront create-invalidation --distribution-id AWS_CLOUDFRONT_DISTRIBUTION_ID --paths '/*'
         - cloudFront 객체 무효화 하기
             - 이렇게 해야 변화를 바로 인식해서 배포를 바로 적용 시킬 수 있다.
-
-## 배포 방법
-- 배포 방법
-    - 배포 방법은 workflow파일의 트리거 부분을 먼저 확인한다.
-    - on:
-      push:
-        branches:
-          - deploy
-    - 트리거 방법에 맞춰서 깃 허브 이벤트를 주면 된다
-    - 지금과 같은 경우는 push branches : deploy 로 되어 있으니 deploy에 Push가 되면 자동으로 github Action 으로 들어가 workFlow가 작동된다.
-# 배포 확인
-- 배포 확인
-    - github Action 페이지로 가면 지금까지 해온 workFlow를 볼 수 있다.
-    - 또한 각 workFlow로 들어가면 프로세스로 배포가 되었는지를 확인할 수 있다
-    
-
 ### 참고
 
 - [https://zzsza.github.io/development/2020/06/06/github-action/](https://zzsza.github.io/development/2020/06/06/github-action/)
