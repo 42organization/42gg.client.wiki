@@ -89,6 +89,7 @@
 # 💪 공부 자료
 - [자배님의 scss 정리](https://www.notion.so/SCSS-72a5896598b64beeadca8e953f7283a9)
 - [자배님의 next/Image 정리](https://www.notion.so/NextJS-Image-9a392c7e14df4460bf1f5f37d05d35fa)
+- [자배님의 Google analytics 4 정리](https://www.notion.so/Google-analytics-4-900fc278914e4cd7820b60eec9c5e013)
 - [개인 프로필 페이지 chart Library](https://react-chartjs-2.js.org/examples/line-chart)
 - [랭크 페이지 pagination Library](https://www.npmjs.com/package/react-js-pagination)
 - [CSS 상대 단위 - em과 rem](https://www.daleseo.com/css-em-rem/)
