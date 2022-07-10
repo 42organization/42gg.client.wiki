@@ -37,7 +37,7 @@
 
 # 🖼 설계
 + [🌈Figma 화면설계(6/2)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1) | <a href="https://github.com/pearpearB">배재영 @jabae</a>
-+ [🛣Figma 뷰 플로우차트(6/20)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1) | <a href="https://github.com/Arkingco">박기선 @kipark</a> 
++ [🛣Figma 뷰 플로우차트(6/20)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1) | <a href="https://github.com/Arkingco">박기선 @kipark</a> & <a href="https://github.com/pearpearB">배재영 @jabae</a>
 + [✨Figma 화면디자인(6/21)](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1) | <a href="https://github.com/pearpearB">배재영 @jabae</a> & <a href="https://github.com/tamagoyakii">김지현 @jihyukim</a>
 + [🤙Figma 페이지 설계 IA(7-10)](https://www.figma.com/file/msLjDa7dYVf5hKPvqnmXSi/42gg-Information-Architecture?node-id=0%3A1)  | <a href="https://github.com/Arkingco">박기선 @kipark</a> & <a href="https://github.com/pearpearB">배재영 @jabae</a>
 
