@@ -4,11 +4,11 @@
 
 <table>
   <tr>
-    <td>LEAD🐰</td>
-    <td>🐻</td>
-    <td>PM 🦁</td>
-    <td>🐨</td>
-    <td>🐤</td>
+    <td align=center>LEAD🐰</td>
+    <td align=center>🐻</td>
+    <td align=center>PM 🦁</td>
+    <td align=center>🐨</td>
+    <td align=center>🐤</td>
   </tr>
   <tr>
     <td align=center><a href="https://github.com/pearpearB">배재영 @jabae</a></td>
