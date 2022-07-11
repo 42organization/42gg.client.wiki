@@ -71,6 +71,12 @@
     <td align=center>[Chromium] possible side effect in debug evaluate</td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5B%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%5D-Chromium-:-possible-side-effect-in-debug-evaluate"> [원인 및 해결]</a></td>
   </tr>
+<tr>
+    <td align=center> 해결 </td>
+    <td align=center><a href="https://github.com/su1715">박수정 @sujpark</a></td>
+    <td align=center>[Next.js] 동적 라우팅된 페이지 404 에러 </td>
+    <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5BNext.js%5D-%EB%8F%99%EC%A0%81-%EB%9D%BC%EC%9A%B0%ED%8C%85%EB%90%9C-%ED%8E%98%EC%9D%B4%EC%A7%80-404-%EC%97%90%EB%9F%AC"> [원인 및 해결]</a></td>
+  </tr>
 
 <!--
   작성예시
