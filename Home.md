@@ -77,6 +77,14 @@
     <td align=center>[Next.js] 동적 라우팅된 페이지 404 에러 </td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5BNext.js%5D-%EB%8F%99%EC%A0%81-%EB%9D%BC%EC%9A%B0%ED%8C%85%EB%90%9C-%ED%8E%98%EC%9D%B4%EC%A7%80-404-%EC%97%90%EB%9F%AC"> [원인 및 해결]</a></td>
   </tr>
+<tr>
+    <td align=center> 해결 </td>
+    <td align=center><a href="https://github.com/su1715">박수정 @sujpark</a></td>
+    <td align=center>[Next.js] url을 통해 특정 페이지에 직접 접근하는 것 막기 ~Redirect~ </td>
+    <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5BNext.js%5D-url%EC%9D%84-%ED%86%B5%ED%95%B4-%ED%8A%B9%EC%A0%95-%ED%8E%98%EC%9D%B4%EC%A7%80%EC%97%90-%EC%A7%81%EC%A0%91-%EC%A0%91%EA%B7%BC%ED%95%98%EB%8A%94-%EA%B2%83-%EB%A7%89%EA%B8%B0-~Redirect~"> [원인 및 해결]</a></td>
+  </tr>
+
+
 
 <!--
   작성예시
