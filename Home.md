@@ -85,8 +85,12 @@
     <td align=center>[Next.js] url을 통해 특정 페이지에 직접 접근하는 것 막기 ~Redirect~ </td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5BNext.js%5D-url%EC%9D%84-%ED%86%B5%ED%95%B4-%ED%8A%B9%EC%A0%95-%ED%8E%98%EC%9D%B4%EC%A7%80%EC%97%90-%EC%A7%81%EC%A0%91-%EC%A0%91%EA%B7%BC%ED%95%98%EB%8A%94-%EA%B2%83-%EB%A7%89%EA%B8%B0-~Redirect~"> [원인 및 해결]</a></td>
   </tr>
-
-
+<tr>
+    <td align=center> 해결 </td>
+    <td align=center><a href="https://github.com/pearpearB">배재영 @jabae</a></td>
+    <td align=center>[typescript] 사용자 지정 타입에 '또는'을 쓰고 데이터에 접근하는 경우 type error</td>
+    <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5Btypescript%5D-사용자-지정-타입에-'또는'을-쓰고-데이터에-접근하는-경우-type-error"> [원인 및 해결]</a></td>
+  </tr>
 
 <!--
   작성예시
