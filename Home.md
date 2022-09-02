@@ -4,6 +4,7 @@
 
 <table>
   <tr>
+    <td align=center>역할</td>
     <td align=center>LEAD🐰</td>
     <td align=center>🐻</td>
     <td align=center>PM 🦁</td>
@@ -11,6 +12,7 @@
     <td align=center>🐤</td>
   </tr>
   <tr>
+    <td align=center>이름</td>
     <td align=center><a href="https://github.com/pearpearB">배재영 @jabae</a></td>
     <td align=center><a href="https://github.com/KimDae-hyun">김대현 @daekim</a></td>
     <td align=center><a href="https://github.com/su1715">박수정 @sujpark</a></td>
@@ -18,6 +20,7 @@
     <td align=center><a href="https://github.com/tamagoyakii">김지현 @jihyukim</a></td>
   </tr>
   <tr>
+    <td align=center>Beta</td>
     <td align=center>레이아웃, 메인 페이지<br /> 와이어프레임, 디자인</td>
     <td align=center>랭크, 로그인,<br /> 에러 페이지</td>
     <td align=center>매치, 유저 페이지</td>
@@ -25,6 +28,7 @@
     <td align=center>여러 모달<br /> 디자인 시안</td>
   </tr>
   <tr>
+    <td align=center>Version1</td>
     <td align=center>랭크, 게임 페이지<br />일반전 적용 및 리팩토링</td>
     <td align=center>통계 페이지</td>
     <td align=center>레이아웃, 메인 페이지<br />일반전 적용 및 리팩토링</td>
