@@ -32,7 +32,7 @@
     <td align=center>랭크, 게임 페이지<br />일반전 적용 및 리팩토링</td>
     <td align=center>통계 페이지</td>
     <td align=center>레이아웃, 메인 페이지<br />일반전 적용 및 리팩토링</td>
-    <td align=center>통계 페이지</td>
+    <td align=center>통계 페이지 </td>
     <td align=center>매치, 유저 페이지<br />일반전 적용 및 리팩토링</td>
   </tr>
 </table>
@@ -47,7 +47,6 @@
 + [🔌Week6~7: 서버와 연결! 및 테스트](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%94%8CWeek6-~-7:-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EB%B0%8F-%EC%84%9C%EB%B2%84%EC%99%80-%EC%97%B0%EA%B2%B0!)
 + [✅Week8 ~ 배포 이후 : 서비스 운영은 처음이야!](https://github.com/42organization/42arcade.gg.client/wiki/%E2%9C%85-%EB%B0%B0%ED%8F%AC-%EC%9D%B4%ED%9B%84-:-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%B4%EC%98%81%EC%9D%80-%EC%B2%98%EC%9D%8C%EC%9D%B4%EC%95%BC!)
 
-https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84
 
 # 🤝 Team Rule
 + 오버커뮤니케이션을 통해 의견조율 및 상황 공유하기
@@ -61,6 +60,9 @@ https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84
 + [🌈Figma 화면설계(6/2)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1) | <a href="https://github.com/pearpearB">배재영 @jabae</a>
 + [🛣Figma 뷰 플로우차트(6/20)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1) | <a href="https://github.com/Arkingco">박기선 @kipark</a> & <a href="https://github.com/pearpearB">배재영 @jabae</a>
 + [✨Figma 화면디자인(6/21)](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1) | <a href="https://github.com/pearpearB">배재영 @jabae</a> & <a href="https://github.com/tamagoyakii">김지현 @jihyukim</a>
++ [😎version 1 API설계(9/5)](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84
+) 
+
 
 
 
