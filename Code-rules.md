@@ -65,12 +65,12 @@
 ## 📢 **import order**
 
 ```
-next
-react
-recoil
-types
-utils
-components
-[icon]
-styles
+next             - from 'next/*'
+react            - from 'react/*'
+recoil           - from 'recoil'
+types            - from 'type/*'
+utils            - from 'utils/*'
+components       - from 'components/*'
+[icon]           - from 'react-icons/io5'
+styles           - from 'styles/*'
 ```
