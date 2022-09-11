@@ -23,7 +23,7 @@
     <td align=center>Beta</td>
     <td align=center>레이아웃, 메인 페이지<br />와이어프레임, 디자인</td>
     <td align=center>랭크, 로그인,<br /> 에러 페이지</td>
-    <td align=center>매치, 유저 페이지</td>
+    <td align=center>매치, 유저 페이지, 모달 통합 관리</td>
     <td align=center>게임 페이지<br />배포 자동화</td>
     <td align=center>여러 모달<br />디자인 시안</td>
   </tr>
@@ -38,7 +38,6 @@
 </table>
 
 # 🗣 회의록
-
 + [🧎‍♂️Week1: 자기소개 및 기획 참여](https://github.com/42organization/42arcade.gg.client/wiki/🧎%E2%80%8D♂%EF%B8%8FWeek1:-자기소개-및-기획)
 + [👨‍🦯Week2: 기획 및 화면 설계](https://github.com/42organization/42arcade.gg.client/wiki/👨%E2%80%8D🦯Week2:-기획-및-화면-설계)
 + [🏃‍♂️Week3: 코드 달리기!](https://github.com/42organization/42arcade.gg.client/wiki/🏃%E2%80%8D♂%EF%B8%8FWeek3:-코드-달리기!)
@@ -128,15 +127,18 @@
 
 </table>
 
-# 💪 공부 자료
-- [자배님의 scss 정리](https://www.notion.so/SCSS-72a5896598b64beeadca8e953f7283a9)
-- [자배님의 next/Image 정리](https://www.notion.so/NextJS-Image-9a392c7e14df4460bf1f5f37d05d35fa)
-- [자배님의 Google analytics 4 정리](https://www.notion.so/Google-analytics-4-900fc278914e4cd7820b60eec9c5e013)
-- [자배님의 시퀀스 다이어그램 정리](https://www.notion.so/8559b63a13314870b28e3902192b0df1)
+# 📖 공부 기록
+- @jabae [의 scss 정리](https://www.notion.so/SCSS-72a5896598b64beeadca8e953f7283a9)
+- @jabae [의 next/Image 정리](https://www.notion.so/NextJS-Image-9a392c7e14df4460bf1f5f37d05d35fa)
+- @jabae [의 Google analytics 4 정리](https://www.notion.so/Google-analytics-4-900fc278914e4cd7820b60eec9c5e013)
+- @jabae [의 시퀀스 다이어그램 정리](https://www.notion.so/8559b63a13314870b28e3902192b0df1)
+- @su1715 [의 Next.js 에 대한 거의 모든 것](https://velog.io/@sj_dev_js/Next.js-%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B1%B0%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83)
+
+# 📚 참고 자료
 - [개인 프로필 페이지 chart Library](https://react-chartjs-2.js.org/examples/line-chart)
 - [랭크 페이지 pagination Library](https://www.npmjs.com/package/react-js-pagination)
 - [CSS 상대 단위 - em과 rem](https://www.daleseo.com/css-em-rem/)
-- [React API를 연동한 Paigination 구현 ](https://cotak.tistory.com/112)
+- [React API를 연동한 Pagination 구현 ](https://cotak.tistory.com/112)
 - [Next.js 100% 활용하기 (feat. getInitialProps, getStaticPath, getStaticProps, getServerSideProps, storybook)](https://velog.io/@devstone/Next.js-100-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-feat.-initialProps-webpack-storybook)
 - [이번에야말로 CSS Flex를 익혀보자](https://studiomeal.com/archives/197)
 - [타입스크립트 쓰는 이유 & 필수 문법 10분 정리](https://www.youtube.com/watch?v=xkpcNolC270)
