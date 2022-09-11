@@ -53,7 +53,7 @@
 + 확실하지 않은 부분이 있다면 혼자 결정하지 말고 서로 공유하기!(문제상황, 이유분석)
 + 각자의 의견을 존중하며 배려하기(둥글게😊)
 
-+ [📌git rule](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
++ [📌git rules](https://github.com/42organization/42arcade.gg.client/wiki/git-rule)
 
 # 🖼 설계
 + [🤙Figma 페이지 설계 IA(5/31)](https://www.figma.com/file/msLjDa7dYVf5hKPvqnmXSi/42gg-Information-Architecture?node-id=0%3A1)  | <a href="https://github.com/Arkingco">박기선 @kipark</a> & <a href="https://github.com/pearpearB">배재영 @jabae</a>
