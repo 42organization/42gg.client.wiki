@@ -128,11 +128,11 @@
 </table>
 
 # 📖 공부 기록
-- @jabae [의 scss 정리](https://www.notion.so/SCSS-72a5896598b64beeadca8e953f7283a9)
-- @jabae [의 next/Image 정리](https://www.notion.so/NextJS-Image-9a392c7e14df4460bf1f5f37d05d35fa)
-- @jabae [의 Google analytics 4 정리](https://www.notion.so/Google-analytics-4-900fc278914e4cd7820b60eec9c5e013)
-- @jabae [의 시퀀스 다이어그램 정리](https://www.notion.so/8559b63a13314870b28e3902192b0df1)
-- @su1715 [의 Next.js 에 대한 거의 모든 것](https://velog.io/@sj_dev_js/Next.js-%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B1%B0%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83)
+- <a href="https://github.com/pearpearB">배재영 @jabae</a>[의 scss 정리](https://www.notion.so/SCSS-72a5896598b64beeadca8e953f7283a9)
+- <a href="https://github.com/pearpearB">배재영 @jabae</a>[의 next/Image 정리](https://www.notion.so/NextJS-Image-9a392c7e14df4460bf1f5f37d05d35fa)
+- <a href="https://github.com/pearpearB">배재영 @jabae</a>[의 Google analytics 4 정리](https://www.notion.so/Google-analytics-4-900fc278914e4cd7820b60eec9c5e013)
+- <a href="https://github.com/pearpearB">배재영 @jabae</a>[의 시퀀스 다이어그램 정리](https://www.notion.so/8559b63a13314870b28e3902192b0df1)
+- <a href="https://github.com/su1715">박수정 @sujpark</a>[의 Next.js 에 대한 거의 모든 것](https://velog.io/@sj_dev_js/Next.js-%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B1%B0%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83)
 
 # 📚 참고 자료
 - [개인 프로필 페이지 chart Library](https://react-chartjs-2.js.org/examples/line-chart)
