@@ -23,7 +23,7 @@
     <td align=center>Beta</td>
     <td align=center>레이아웃, 메인 페이지<br />와이어프레임, 디자인</td>
     <td align=center>랭크, 로그인,<br /> 에러 페이지</td>
-    <td align=center>매치, 유저 페이지, 모달 통합 관리</td>
+    <td align=center>매치, 유저 페이지,<br /> 모달 통합 관리</td>
     <td align=center>게임 페이지<br />배포 자동화</td>
     <td align=center>여러 모달<br />디자인 시안</td>
   </tr>
