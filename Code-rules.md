@@ -71,6 +71,6 @@ recoil           - from 'recoil'
 types            - from 'type/*'
 utils            - from 'utils/*'
 components       - from 'components/*'
-[icon]           - from 'react-icons/io5'
+[icon]           - from 'react-icons/*'
 styles           - from 'styles/*'
 ```
