@@ -38,17 +38,17 @@
 </table>
 
 # 🗣 회의록
-## MVP 출시
+### 1️⃣ MVP 출시
 + [🧎‍♂️Week1: 자기소개 및 기획 참여](https://github.com/42organization/42arcade.gg.client/wiki/🧎%E2%80%8D♂%EF%B8%8FWeek1:-자기소개-및-기획)
 + [👨‍🦯Week2: 기획 및 화면 설계](https://github.com/42organization/42arcade.gg.client/wiki/👨%E2%80%8D🦯Week2:-기획-및-화면-설계)
 + [🏃‍♂️Week3: 코드 달리기!](https://github.com/42organization/42arcade.gg.client/wiki/🏃%E2%80%8D♂%EF%B8%8FWeek3:-코드-달리기!)
 + [👨‍🦼Week4: 코드 전력질주! 및 디자인](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%A6%BCWeek4-%EC%BD%94%EB%93%9C-%EC%A0%84%EB%A0%A5%EC%A7%88%EC%A3%BC!)
 + [🎨Week5: 스타일링? 디자인? 난 둘 다 좋아](https://github.com/42organization/42arcade.gg.client/wiki/🎨Week5:-스타일링%3F-디자인%3F-난-둘-다-좋아)
 + [🔌Week6~7: 서버와 연결! 및 테스트](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%94%8CWeek6-~-7:-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EB%B0%8F-%EC%84%9C%EB%B2%84%EC%99%80-%EC%97%B0%EA%B2%B0!)
-## 배포 이후
-+ [✅Week8 ~ 배포 이후 : 서비스 운영은 처음이야!](https://github.com/42organization/42arcade.gg.client/wiki/%E2%9C%85-%EB%B0%B0%ED%8F%AC-%EC%9D%B4%ED%9B%84-:-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%B4%EC%98%81%EC%9D%80-%EC%B2%98%EC%9D%8C%EC%9D%B4%EC%95%BC!)
-## 일반전 업데이트
-+ [Week1 : 화면설계 및 api설계](https://github.com/42organization/42arcade.gg.client/wiki/Week1:-%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84-%EB%B0%8F-%EC%9D%BC%EC%A0%95-%EC%A1%B0%EC%9C%A8)
+### 2️⃣ 배포 이후
++ [Week8 ~ 배포 이후: 서비스 운영은 처음이야!](https://github.com/42organization/42arcade.gg.client/wiki/%E2%9C%85-%EB%B0%B0%ED%8F%AC-%EC%9D%B4%ED%9B%84-:-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%B4%EC%98%81%EC%9D%80-%EC%B2%98%EC%9D%8C%EC%9D%B4%EC%95%BC!)
+### 3️⃣ 일반전 업데이트
++ [Week1: 화면설계 및 api설계](https://github.com/42organization/42arcade.gg.client/wiki/Week1:-%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84-%EB%B0%8F-%EC%9D%BC%EC%A0%95-%EC%A1%B0%EC%9C%A8)
 
 # 🤝 Team Rule
 + 오버커뮤니케이션을 통해 의견조율 및 상황 공유하기
