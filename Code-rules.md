@@ -74,3 +74,21 @@ components       - from 'components/*'
 [icon]           - from 'react-icons/*'
 styles           - from 'styles/*'
 ```
+
+## ⌁ **recoil order**
+
+```
+모든 리코일에는 뒤에 state를 붙여서 사용합니다.
+
+export const errorState = atom<string>({
+  key: `errorState/${v1()}`,
+  default: '',
+});
+
+
+bool 형식의 리코일에 is를 붙이지 않습니다.
+
+X == export const isMyRankScroll = atom<boolean>({
+O == export const Scroll = atom<boolean>({
+
+```
