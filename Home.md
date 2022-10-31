@@ -115,7 +115,12 @@
     <td align=center>[typescript] 사용자 지정 타입에 '또는'을 쓰고 데이터에 접근하는 경우 type error</td>
     <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5Btypescript%5D-사용자-지정-타입에-'또는'을-쓰고-데이터에-접근하는-경우-type-error"> [원인 및 해결]</a></td>
   </tr>
-
+<tr>
+    <td align=center> 해결 </td>
+    <td align=center><a href="https://github.com/KimDae-hyun">김대현 @daekim</a></td>
+    <td align=center>[Next.js] 외부 url의 이미지 처리 시 image loader의 최적화로 인한 이미지 에러 </td>
+    <td align=center><a href="https://github.com/42organization/42arcade.gg.client/wiki/%5BNext.js%5D-%EC%99%B8%EB%B6%80-url%EC%9D%98-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B2%98%EB%A6%AC-%EC%8B%9C-image-loader%EC%9D%98-%EC%B5%9C%EC%A0%81%ED%99%94%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%90%EB%9F%AC"> [원인 및 해결]</a></td>
+  </tr>
 <!--
   작성예시
   복사 후 느낌표사이에 들어가야하는 것들을 커스텀해서 사용해주세요
