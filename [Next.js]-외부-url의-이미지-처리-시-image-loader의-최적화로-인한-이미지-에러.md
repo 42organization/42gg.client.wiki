@@ -27,6 +27,10 @@ Next.js는 이미지를 사용할 때 html의 img태그가 아닌 next/image를 
     />
 ```
 
+## 최종 처리
+DB에서 cdn을 포함한 외부 url을 백엔드에서 S3서버에 올려 내부 uri로 바꿔 보내주었다.
+하여 외부 ur를 사용할 때 발생한 Nextjs의 최적화 문제가 사라졌다. 이전에 처리했던 unoptimized 옵션은 다시 제거해주었다!
+
 ### 참고
 
 + https://yeoulcoding.me/289
