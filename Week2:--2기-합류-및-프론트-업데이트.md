@@ -16,3 +16,25 @@
         - 자바스크립트
         - react
         - next js
+# 11월 1일(화)
+🎉🎉🎉🎉🎉 **him 합류!!!!** 🎉🎉🎉🎉🎉
+### 스크럼
+❗️❗️❗️서버 연결하기❗️❗️❗️
+- jabae
+    - exam 03 통과!!
+    - image issue 해결
+    - 서버 연결 후 테스트
+- jihyukim
+    - exam 03 통과!
+    - 서버 연결 후 테스트
+- daekim
+    - despair
+    - image issue 해결
+    - 페이지네이션 확인
+- kipark
+    - 경험치바 테스트
+- him
+    - 강의 다 보기
+- jisookim
+    - 코알리숑 마스터 회의
+    - 강의 마저 보기
