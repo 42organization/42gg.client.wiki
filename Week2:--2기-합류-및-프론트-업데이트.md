@@ -27,6 +27,7 @@
 - jihyukim
     - exam 03 통과!
     - 서버 연결 후 테스트
+    - seasonMode radio box 디자인 수정
 - daekim
     - despair
     - image issue 해결
