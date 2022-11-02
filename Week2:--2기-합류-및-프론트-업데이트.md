@@ -39,3 +39,22 @@
 - jisookim
     - 코알리숑 마스터 회의
     - 강의 마저 보기
+# 11월 2일(수)
+🎉🎉🎉🎉🎉 **rjeong 합류!!!!** 🎉🎉🎉🎉🎉
+### 스크럼
+- jabae
+    - 게임페이지에 검색창 넣기
+- jihyukim
+    - 모드 탭 수정하기
+- kipark
+    - rjeong님께 페이지, 깃 소개 및 설명
+    - 2기 스터디 기획
+- daekim
+- jisookim
+    - next.js로 포트폴리오 만들기
+- him
+    - next.js로 포트폴리오 만들기
+- rjeong
+    - next.js로 포트폴리오 만들기
+
+[https://www.youtube.com/watch?v=KvoFvmu5eRo](https://www.youtube.com/watch?v=KvoFvmu5eRo)
