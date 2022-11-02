@@ -57,4 +57,4 @@
 - rjeong
     - next.js로 포트폴리오 만들기
 
-[https://www.youtube.com/watch?v=KvoFvmu5eRo](https://www.youtube.com/watch?v=KvoFvmu5eRo)
+[https://www.youtube.com/playlist?list=PLZKTXPmaJk8Lx3TqPlcEAzTL8zcpBz7NP](https://www.youtube.com/playlist?list=PLZKTXPmaJk8Lx3TqPlcEAzTL8zcpBz7NP)
