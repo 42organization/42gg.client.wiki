@@ -59,7 +59,7 @@
     - next.js로 포트폴리오 만들기
 
 [https://www.youtube.com/playlist?list=PLZKTXPmaJk8Lx3TqPlcEAzTL8zcpBz7NP](https://www.youtube.com/playlist?list=PLZKTXPmaJk8Lx3TqPlcEAzTL8zcpBz7NP)
-# 11월 1일(화)
+# 11월 3일(목)
 ### 스크럼
 - jabae
     - 게임 페이지 검색창 추가
@@ -92,3 +92,27 @@
     - 에러를 찾으면서 배우는 중
 
 백에서 테스트 코드 작성이 어려우니 하루 단위로 랭크/일반/모두 돌려가면서 에러 찾기로 했음(다음 주 월요일부터 예상)
+# 11월 4일(금)
+### 스크럼 
+- jabae
+    - 게임 페이지 데이터 형식 바뀐 것 적용
+    - 게임 페이지에서 없는 사람을 url에 포함할 경우 에러 처리 → 메인 페이지로 이동
+    - 백엔드와의 테스트 일정 조율
+- jihyukim
+    - 랭크 타이틀 확인
+    - seasonMode 기본값 고민
+    - 일반전 토글 회색→파란색으로 바꾸기
+    - 알고리즘 문제 풀기
+- kipark
+    - 경험치 모달 디자인 추가 작업
+    - 노말/랭크 결과 모달 작업
+- daekim
+    - 에러 찾기
+    - 2기 기강 잡기
+- him
+    - 유투브 강의 보기
+    - 궁금했던 것들 검색 및 질문
+- rjeong(ACE!!)
+    - 리액트 기초 지식 문서화(.md)
+- jisookim
+    - 유투브 강의 보기
