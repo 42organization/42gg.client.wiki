@@ -1,0 +1,27 @@
+# 11월 7일(월)
+### 스크럼
+- jihyukim
+    - slotId null 들어오는거 해결
+    - 슬롯 깜빡임 해결
+    - cancelModal
+- daekim
+    - basicProfile 승률 받아오기
+    - rankProfile 승률 소수점 확인
+    - 매치 시간 지났는데 myTable로 들어오는 문제 확인
+    - 대킴의 에러 일지
+    - 랭크페이지 리팩토링
+- kipark
+    - 코드 리뷰 당하기
+    - AfterGameModal
+    - pppChangeModal 만들기
+    - 경험치 모달 디자인 적용
+- jabae
+    - 기박이 코드 리뷰
+    - 2기 코드 리뷰
+    - 백앤드에게 잔소리
+- him
+    - 저번주에 작성한 코드 리뷰 당하기
+    - 그에 따른 다음 숙제 받기
+- rjeong
+    - him님 코드 리뷰
+    - 42gg 코드 학습(rank)
