@@ -1,5 +1,10 @@
 # 11월 17일(목)
 ### 전체 회의
+
+#### softwave용 화면 디자인 
+
+- [화면 설계도(figma)](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1&t=rOnpnk89P4MAN6lc-0)
+
 #### 1️⃣ 매칭
 
 1. 매치 버튼 클릭
