@@ -2,6 +2,7 @@
 
 # 😊 팀소개
 
+### 🐾 1기
 <table>
   <tr>
     <td align=center>역할</td>
@@ -30,10 +31,29 @@
   <tr>
     <td align=center>Version1</td>
     <td align=center>랭크, 게임 페이지<br />일반전 적용 및 리팩토링</td>
-    <td align=center>통계 페이지<br />레이아웃 일반전 적용</td>
+    <td align=center>통계 페이지,<br />레이아웃 일반전 적용</td>
     <td align=center>레이아웃, 메인 페이지<br />일반전 적용 및 리팩토링</td>
-    <td align=center>통계 페이지<br />모달 애니메이션 적용</td>
+    <td align=center>통계 페이지,<br />모달 애니메이션 적용</td>
     <td align=center>매치, 유저 페이지<br />일반전 적용 및 리팩토링</td>
+  </tr>
+</table>
+
+### 🌊 2기
+<table>
+  <tr>
+    <td align=center>역할</td>
+    <td align=center>🦭</td>
+    <td align=center>🐬</td>
+  </tr>
+  <tr>
+    <td align=center>이름</td>
+    <td align=center><a href="https://github.com/raehy19">정래현 @rjeong</a></td>
+    <td align=center><a href="https://github.com/HyeongwooIM">임형우 @him</a></td>
+  </tr>
+  <tr>
+    <td align=center>소프트 웨이브</td>
+    <td align=center>,,</td>
+    <td align=center>,,</td>
   </tr>
 </table>
 
