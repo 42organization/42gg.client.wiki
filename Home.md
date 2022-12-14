@@ -66,12 +66,15 @@
 + [🎨Week5: 스타일링? 디자인? 난 둘 다 좋아](https://github.com/42organization/42arcade.gg.client/wiki/🎨Week5:-스타일링%3F-디자인%3F-난-둘-다-좋아)
 + [🔌Week6~7: 서버와 연결! 및 테스트](https://github.com/42organization/42arcade.gg.client/wiki/%F0%9F%94%8CWeek6-~-7:-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EB%B0%8F-%EC%84%9C%EB%B2%84%EC%99%80-%EC%97%B0%EA%B2%B0!)
 ### 2️⃣ 배포 이후
-+ [Week8 ~ 배포 이후: 서비스 운영은 처음이야!](https://github.com/42organization/42arcade.gg.client/wiki/%E2%9C%85-%EB%B0%B0%ED%8F%AC-%EC%9D%B4%ED%9B%84-:-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%B4%EC%98%81%EC%9D%80-%EC%B2%98%EC%9D%8C%EC%9D%B4%EC%95%BC!)
++ [배포 이후: 서비스 운영은 처음이야!](https://github.com/42organization/42arcade.gg.client/wiki/%E2%9C%85-%EB%B0%B0%ED%8F%AC-%EC%9D%B4%ED%9B%84-:-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%B4%EC%98%81%EC%9D%80-%EC%B2%98%EC%9D%8C%EC%9D%B4%EC%95%BC!)
 ### 3️⃣ Version 1: 일반전 업데이트
 + [Week1: 화면설계 및 api설계](https://github.com/42organization/42arcade.gg.client/wiki/Week1:-%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84-%EB%B0%8F-%EC%9D%BC%EC%A0%95-%EC%A1%B0%EC%9C%A8)
 + [Week2: 2기 합류 및 프론트 업데이트](https://github.com/42organization/42arcade.gg.client/wiki/Week2:--2%EA%B8%B0-%ED%95%A9%EB%A5%98-%EB%B0%8F-%ED%94%84%EB%A1%A0%ED%8A%B8-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 + [Week3: 페이지 테스트](https://github.com/42organization/42arcade.gg.client/wiki/Week3:-%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 + [Week4: 일반전 배포 및 소프트 웨이브 준비](https://github.com/42organization/42arcade.gg.client/wiki/Week4:-%EC%9D%BC%EB%B0%98%EC%A0%84-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-%EC%86%8C%ED%94%84%ED%8A%B8-%EC%9B%A8%EC%9D%B4%EB%B8%8C-%EC%A4%80%EB%B9%84)
+
+### 업데이트 이후
++ [업데이트 이후](https://github.com/42organization/42arcade.gg.client/wiki/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%9D%B4%ED%9B%84)
 
 # 🤝 Team Rule
 + 오버커뮤니케이션을 통해 의견조율 및 상황 공유하기
