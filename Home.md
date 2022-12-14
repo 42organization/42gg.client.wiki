@@ -73,7 +73,7 @@
 + [Week3: 페이지 테스트](https://github.com/42organization/42arcade.gg.client/wiki/Week3:-%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 + [Week4: 일반전 배포 및 소프트 웨이브 준비](https://github.com/42organization/42arcade.gg.client/wiki/Week4:-%EC%9D%BC%EB%B0%98%EC%A0%84-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-%EC%86%8C%ED%94%84%ED%8A%B8-%EC%9B%A8%EC%9D%B4%EB%B8%8C-%EC%A4%80%EB%B9%84)
 
-### 업데이트 이후
+### 4️⃣ 업데이트 이후
 + [업데이트 이후](https://github.com/42organization/42arcade.gg.client/wiki/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%9D%B4%ED%9B%84)
 
 # 🤝 Team Rule
