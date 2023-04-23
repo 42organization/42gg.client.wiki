@@ -76,7 +76,7 @@
     <td align=center>관리자 페이지</td>
     <td align=center>사이드바,<br /> GNB, <br /> 공지 관리 페이지 <br /> 기타 에러 처리 </td>
     <td align=center> 😴 </td>
-    <td align=center><br /> ? </td>
+    <td align=center><br /> 유저 자세히 모달, <br /> 이미지 업로드 구현, <br /> 슬롯 관리 페이지, <br /> 게임 관리 페이지</td>
     <td align=center><br /> 개발 문서 리빌딩,<br /> 피드백 관리 페이지,<br /> 알림 관리 페이지,<br /> 패널티 관리 페이지,<br /> Toast 팝업,<br /> 기타 에러 분석 및 처리<br /> </td>
     <td align=center><br /> ? </td>
   </tr>
